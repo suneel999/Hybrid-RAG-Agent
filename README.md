@@ -94,5 +94,4 @@ Other scripts: `python hybrid_query.py` (compare dense vs BM25 vs hybrid), `pyth
 ## Tech
 Python · OpenAI (embeddings + Responses API) · Qdrant Cloud · rank-bm25 · Pydantic
 
----
-✍️ TODO: Built by **[your name]** – [LinkedIn](https://linkedin.com/in/your-profile)
+Built by suneel
